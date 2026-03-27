@@ -1,0 +1,16 @@
+.DS_Store
+.idea/
+.vscode/
+
+backend/target/
+backend/.mvn/
+backend/mvnw
+backend/mvnw.cmd
+
+frontend/.next/
+frontend/node_modules/
+frontend/out/
+
+.env
+.env.local
+*.log
