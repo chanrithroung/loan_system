@@ -22,11 +22,19 @@ The backend seeds these accounts on first run:
 - Admin: `admin@loansystem.local` / `Admin@123`
 - Loan Officer: `officer@loansystem.local` / `Officer@123`
 
-## Run PostgreSQL
+## Set Up PostgreSQL
+
+Run PostgreSQL directly on your machine and create the database used by the backend:
 
 ```bash
-docker compose up -d postgres
+createdb -U postgres loan_system
 ```
+
+If your local PostgreSQL credentials are different from the defaults in `backend/src/main/resources/application.yml`, set:
+
+- `DATABASE_URL`
+- `DATABASE_USERNAME`
+- `DATABASE_PASSWORD`
 
 ## Run Backend
 

@@ -13,4 +13,5 @@ frontend/out/
 
 .env
 .env.local
-*.log
+*.lo
+g
